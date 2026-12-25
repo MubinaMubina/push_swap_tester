@@ -2,7 +2,7 @@
 
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Language](https://img.shields.io/badge/language-Bash-blue)
-![Status](https://img.shields.io/badge/status-42%20Ready-success)
+![Status](https://img.shields.io/badge/status-Ready-success)
 ![Tests](https://img.shields.io/badge/tests-100%2B-orange)
 
 
@@ -48,7 +48,7 @@ Expected output:
 Error
 
 
-📊 42 Evaluation Rules :
+📊 Evaluation Rules :
 100 numbers → < 700 operations
 500 numbers → < 5500 operations
 No memory leaks

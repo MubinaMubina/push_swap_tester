@@ -109,7 +109,7 @@ help:
 	@echo "  $(GREEN)test-quick$(NC)  - Run quick tests only"
 	@echo "  $(GREEN)valgrind$(NC)    - Run with Valgrind"
 	@echo "  $(GREEN)leak$(NC)        - Check for memory leaks (macOS)"
-	@echo "  $(GREEN)norm$(NC)        - Check code style (42 Norm)"
+	@echo "  $(GREEN)norm$(NC)        - Check code style (norminette)"
 	@echo "  $(GREEN)lint$(NC)        - Run clang-tidy"
 	@echo "  $(GREEN)help$(NC)        - Show this help"
 

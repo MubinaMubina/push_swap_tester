@@ -50,7 +50,7 @@ Expected output:
 Error
 
 
-📊 Evaluation Rules :
+📊 Pass Criteria :
 100 numbers → < 700 operations
 500 numbers → < 5500 operations
 No memory leaks
